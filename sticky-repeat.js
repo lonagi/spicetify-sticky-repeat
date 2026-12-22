@@ -1,4 +1,4 @@
-// Sticky Repeat 1.0.0 — preserve the selected repeat mode across Spotify tracks.
+// Sticky Repeat 1.0.1: preserve the selected repeat mode across Spotify tracks.
 // Local-only Spicetify extension. No network, credentials, or telemetry.
 (function (root) {
   "use strict";
@@ -247,7 +247,7 @@
     mount();
     render();
     root.__stickyRepeat = {
-      version: "1.0.0",
+      version: "1.0.1",
       status: controller.snapshot,
       dispose() {
         controller.dispose();
@@ -261,7 +261,7 @@
         delete root.__stickyRepeat;
       },
     };
-    console.info("[Sticky Repeat] Loaded 1.0.0");
+    console.info("[Sticky Repeat] Loaded 1.0.1");
   }
   boot();
 })(globalThis);

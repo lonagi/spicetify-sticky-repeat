@@ -2,7 +2,7 @@
 
 Сохраняет выбранный режим повтора при переходе к другой песне: без повтора, очередь или **одна песня**.
 
-![Sticky Repeat](preview.png)
+![Sticky Repeat](demo.gif)
 
 [English](README.md)
 

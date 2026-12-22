@@ -2,7 +2,7 @@
 
 Keep your selected Spotify repeat mode when you switch tracks, including **repeat one**.
 
-![Sticky Repeat](preview.png)
+![Sticky Repeat](demo.gif)
 
 [Русская инструкция](README.ru.md)
 
