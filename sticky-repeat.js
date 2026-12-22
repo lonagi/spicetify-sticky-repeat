@@ -186,7 +186,7 @@
     function render() {
       const status = controller.snapshot();
       const label = `Сохранять режим повтора: ${status.enabled ? "включено" : "выключено"}` +
-        (status.enabled && status.desired !== null ? ` — ${modeNames[status.desired]}` : "");
+        (status.enabled && status.desired !== null ? `, ${modeNames[status.desired]}` : "");
       menu?.setState(status.enabled);
       if (button) {
         button.active = status.enabled;

@@ -1,0 +1,11 @@
+{
+  "name": "Sticky Repeat",
+  "description": "Keeps your repeat mode, including repeat one, when the track changes. Adds a lock toggle next to the repeat button.",
+  "preview": "preview.png",
+  "main": "sticky-repeat.js",
+  "readme": "README.md",
+  "authors": [
+    { "name": "lonagi", "url": "https://github.com/lonagi" }
+  ],
+  "tags": ["repeat", "playback", "player"]
+}

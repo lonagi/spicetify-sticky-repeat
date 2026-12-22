@@ -2,6 +2,8 @@
 
 Keep your selected Spotify repeat mode when you switch tracks, including **repeat one**.
 
+![Sticky Repeat](preview.png)
+
 [Русская инструкция](README.ru.md)
 
 Spotify can reset repeat one when you skip to another song. Sticky Repeat remembers your choice and restores it on the next track. Switching repeat off using Spotify's normal repeat button updates the remembered choice too.
@@ -17,6 +19,13 @@ The toggle is enabled by default and saved between Spotify sessions. On startup,
 
 ## Install
 
+### From Spicetify Marketplace
+
+1. Install [Spicetify](https://spicetify.app/docs/getting-started) and its [Marketplace](https://github.com/spicetify/marketplace).
+2. Open the **Marketplace** tab in Spotify, find **Sticky Repeat** under Extensions and click **Install**.
+
+### Manually
+
 1. Install [Spicetify](https://spicetify.app/docs/getting-started).
 2. Download [sticky-repeat.js](https://raw.githubusercontent.com/lonagi/spicetify-sticky-repeat/main/sticky-repeat.js) and put it in Spicetify's `Extensions` folder. On a standard macOS installation this is `~/.config/spicetify/Extensions/`. Run `spicetify -c` to locate your configuration file; the `Extensions` folder is beside it.
 3. Enable the extension and apply the changes:
@@ -29,6 +38,8 @@ The toggle is enabled by default and saved between Spotify sessions. On startup,
 If the macOS installer has not added Spicetify to your PATH, replace `spicetify` in these commands with `~/.spicetify/spicetify`. Applying changes restarts Spotify.
 
 ## Remove
+
+If you installed it from Marketplace, open the extension's card in the Marketplace tab and click **Remove**. For a manual install:
 
 ```sh
 spicetify config extensions sticky-repeat.js-
